@@ -1,9 +1,24 @@
-# follower-bot-373-project
+# Leader–follower robot (2022)
 
-The project was made using two robots we made. We used the Zumo platform along with F411-RE Nucleo boards for each.
-One was a leader controlled by us using a Nintendo 64 controller, with a special purpose unit made of an array of LEDs connected to an Arduino Uno on top to blink certain patterns for certain directions.
-The follower bot was semi autonomous and used a PixyCam to detect the patterns blinked to follow the leader and maintained stability and direction using an ultrasonic sensor and PID control.
-Obviously this is not all of the code as all the preprocessor and pre-generated files were too large, and I felt pointless to push.
-Would be happy to talk more about this and help if anyone reaches out though.
+University of Michigan embedded-systems team project. A pair of physical Zumo
+robots used STM32F411 Nucleo boards for a leader–follower demonstration.
 
-Thanks!
+The leader was manually controlled and communicated directional commands using
+an Arduino-driven LED unit. The follower used a PixyCam to detect the colour
+signals, ultrasonic range sensing, and discrete PWM motor commands for motion
+and following behaviour.
+
+This is a team project to which I contributed; the retained source files
+document the integrated firmware rather than a complete individual work
+product. The archived follower implementation uses threshold-based control,
+not a validated PID controller.
+
+## Archive contents
+
+- [Leader firmware](leaderbot.c): controller input, GPIO and motor PWM.
+- [Follower firmware](followerbot_integrated.c): I²C camera communication,
+  ultrasonic timing and motor-control logic.
+
+These are retained source snapshots, not a standalone build. The generated
+STM32 project files, board configuration, headers and dependencies are not
+included. No new hardware validation or reproduction claim is made.

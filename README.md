@@ -5,13 +5,14 @@ robots used STM32F411 Nucleo boards for a leader–follower demonstration.
 
 The leader was manually controlled and communicated directional commands using
 an Arduino-driven LED unit. The follower used a PixyCam to detect the colour
-signals, ultrasonic range sensing, and discrete PWM motor commands for motion
-and following behaviour.
+signals, ultrasonic range sensing, and PWM motor commands for motion
+and following behaviour. PID distance control was part of the final team demonstration.
 
 This is a team project to which I contributed; the retained source files
 document the integrated firmware rather than a complete individual work
-product. The archived follower implementation uses threshold-based control,
-not a validated PID controller.
+product. The retained follower firmware snapshot implements threshold-based control.
+The PID implementation demonstrated by the team is not present in these archived files;
+they do not reproduce that final demonstration.
 
 ## Archive contents
 
